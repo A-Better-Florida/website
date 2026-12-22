@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Better Florida, Inc.</title>
+<meta name="description" content="A Better Florida, Inc. is a Florida 501(c)(4) nonprofit organization and the sponsor of the Buy Brightline campaign.">
+<link rel="canonical" href="https://abetterflorida.net/">
+<meta property="og:title" content="A Better Florida, Inc.">
+<meta property="og:description" content="A Florida 501(c)(4) nonprofit organization and the sponsor of the Buy Brightline campaign.">
+<meta property="og:url" content="https://abetterflorida.net/">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --green: #0d4a3e;
+    --green-dark: #08342b;
+    --sun: #ffc845;
+    --ink: #17251f;
+    --muted: #4c5c55;
+    --line: #d5dfda;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: #fff;
+    font: 1.0625rem/1.65 "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+  }
+  .wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+  a { color: var(--green); text-underline-offset: .2em; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+  h1, h2 { line-height: 1.12; margin: 0; text-wrap: balance; }
+
+  header { background: var(--green); color: #fff; border-bottom: 10px solid var(--sun); }
+  nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.5rem 0; }
+  nav a { color: #fff; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  .name { font-weight: 700; }
+  .links { display: flex; gap: 1.5rem; }
+  .hero { padding: 4.5rem 0 5rem; }
+  h1 { font-size: clamp(2.75rem, 9vw, 5.25rem); font-weight: 800; letter-spacing: -.03em; }
+  .hero p { max-width: 36rem; margin: 1.5rem 0 0; font-size: 1.25rem; line-height: 1.5; }
+
+  section { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem 3rem; padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
+  section:last-child { border-bottom: 0; }
+  h2 { font-size: 1.625rem; font-weight: 700; letter-spacing: -.01em; }
+  section p { max-width: 38rem; margin: 0 0 1rem; }
+  section p:last-child { margin-bottom: 0; }
+  .button { display: inline-block; margin-top: .5rem; padding: .75rem 1.25rem; background: var(--sun); color: var(--green-dark); font-weight: 700; text-decoration: none; border-radius: 4px; }
+  .button:hover { background: #ffd66f; }
+  address { font-style: normal; }
+
+  footer { background: var(--green-dark); color: #fff; padding: 2rem 0; font-size: .9375rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; }
+  footer a { color: #fff; }
+
+  @media (max-width: 44rem) {
+    section { grid-template-columns: 1fr; padding: 2.5rem 0; }
+    .hero { padding: 3rem 0 3.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="name" href="/">A Better Florida, Inc.</a>
+      <div class="links">
+        <a href="#work">Our work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>A Better Florida</h1>
+      <p>A Better Florida, Inc. is a Florida 501(c)(4) nonprofit organization that helps Floridians organize and advocate for conditions that make life in the Sunshine State better.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="work">
+    <h2>Our work: Buy Brightline</h2>
+    <div>
+      <p>A Better Florida, Inc. sponsors Buy Brightline, a grassroots campaign asking the State of Florida to purchase the Brightline passenger railroad and operate it as public infrastructure.</p>
+      <p>Supporters sign a pledge, attend campaign events, and contact their state lawmakers.</p>
+      <p><a class="button" href="https://www.buybrightline.com">Visit Buy Brightline</a></p>
+    </div>
+  </section>
+
+  <section id="texts">
+    <h2>Text messages</h2>
+    <div>
+      <p>A Better Florida, Inc. sends text messages through its Buy Brightline campaign. Supporters can choose to receive them by entering a mobile number and checking the optional text message box on the pledge form at <a href="https://www.buybrightline.com">buybrightline.com</a>.</p>
+      <p>Messages include campaign updates, event reminders, calls to action, surveys, and donation requests. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</p>
+      <p>Read the <a href="https://www.buybrightline.com/sms-terms">SMS Terms</a> and <a href="https://www.buybrightline.com/privacy-policy">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <address>
+      <p><strong>A Better Florida, Inc.</strong><br>
+      2203 Gopher Tortoise Terrace<br>
+      Oakland, FL 34787</p>
+    </address>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 A Better Florida, Inc., a 501(c)(4) nonprofit organization</span>
+    <span><a href="https://www.buybrightline.com/privacy-policy">Privacy Policy</a> &nbsp; <a href="https://www.buybrightline.com/sms-terms">SMS Terms</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
